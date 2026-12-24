@@ -15,9 +15,10 @@ I'm Daniel, an IT professional with a background in cloud computing, systems adm
 
 | Project | What it does |
 | :--- | :--- |
-| [**AWS Multi-Region Infrastructure**](https://github.com/DanielP33/worldskills-cloud-2024) | Competition architecture: two AWS regions, three VPCs, auto scaling, load balancing and shared storage. |
-| [**Admin-Toolbox**](https://github.com/DanielP33/Admin-Toolbox) | A PowerShell toolkit for Windows administration, diagnostics and maintenance. |
-| [**Kubernetes Project**](https://github.com/DanielP33/Kubernetes-Project) | Kubernetes deployment lab with TLS certificates and secrets. |
+| [**AWS Multi-Region Infrastructure**](https://github.com/DanielP33/worldskills-cloud-2024) | National gold-winning competition case study: two AWS regions, three VPCs, auto scaling and isolated networks. |
+| [**Kubernetes Service Gateway**](https://github.com/DanielP33/Kubernetes-Project) | Tested local Kind lab with TLS routing, private services and persistent PostgreSQL. |
+| [**Admin-Toolbox**](https://github.com/DanielP33/Admin-Toolbox) | PowerShell toolkit for Windows diagnostics and guarded maintenance. |
+| [**Texture Studio**](https://github.com/DanielP33/EasyNVidiaTT) | Native Rust desktop and CLI workflow for DDS texture compression (preview). |
 
 ## `03` / My stack
 

@@ -1,16 +1,33 @@
-## Hi there 👋
+<!-- GitHub Profile README • DanielP33 -->
+<p align="center">
+  <img src="./assets/banner.svg" alt="Daniel P. | Cloud, Systems, Security | WorldSkills Portugal 2024 national gold" width="100%">
+</p>
 
-<!--
-**DanielP33/DanielP33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## `01` / About me
 
-Here are some ideas to get you started:
+I'm Daniel, an IT professional with a background in cloud computing, systems administration and cybersecurity. I enjoy building infrastructure, automating the repetitive stuff, and making systems reliable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **National Champion · WorldSkills Portugal 2024** — Cloud Computing
+- **Regional Champion · AzoresSkills 2024** — Cloud Computing
+- **Cisco** — CCNA · CyberOps Associate
+
+## `02` / Selected projects
+
+| Project | What it does |
+| :--- | :--- |
+| [**AWS Multi-Region Infrastructure**](https://github.com/DanielP33/worldskills-cloud-2024) | Competition architecture: two AWS regions, three VPCs, auto scaling, load balancing and shared storage. |
+| [**Admin-Toolbox**](https://github.com/DanielP33/Admin-Toolbox) | A PowerShell toolkit for Windows administration, diagnostics and maintenance. |
+| [**Kubernetes Project**](https://github.com/DanielP33/Kubernetes-Project) | Kubernetes deployment lab with TLS certificates and secrets. |
+
+## `03` / My stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Cloud & infrastructure** | AWS · Proxmox · Docker · Kubernetes |
+| **Networking & security** | Cisco · pfSense · VLANs · VPNs |
+| **Systems** | Linux · Windows Server · Active Directory |
+| **Automation** | Bash · PowerShell · Python · Terraform · Ansible |
+
+<p align="center">
+  <sub>Build. Automate. Secure.</sub>
+</p>

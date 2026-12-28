@@ -5,7 +5,7 @@
 
 ## `01` / About me
 
-I'm Daniel, an IT professional with a background in cloud computing, systems administration and cybersecurity. I enjoy building infrastructure, automating the repetitive stuff, and making systems reliable.
+I'm Daniel, an IT professional working across systems administration, networking, infrastructure and cybersecurity. I build and maintain Windows and Linux environments, virtualized services, networks and storage, and automate the repetitive stuff to keep systems reliable.
 
 - **National Champion · WorldSkills Portugal 2024** — Cloud Computing
 - **Regional Champion · AzoresSkills 2024** — Cloud Computing
@@ -16,7 +16,7 @@ I'm Daniel, an IT professional with a background in cloud computing, systems adm
 | Project | What it does |
 | :--- | :--- |
 | [**AWS Multi-Region Infrastructure**](https://github.com/DanielP33/worldskills-cloud-2024) | National gold-winning competition case study: two AWS regions, three VPCs, auto scaling and isolated networks. |
-| [**Kubernetes Service Gateway**](https://github.com/DanielP33/Kubernetes-Project) | Tested local Kind lab with TLS routing, private services and persistent PostgreSQL. |
+| [**Kubernetes Service Gateway**](https://github.com/DanielP33/Kubernetes-Project) | Local Kubernetes gateway with TLS routing and persistent PostgreSQL, alongside historical multi-service AWS manifests. |
 | [**Admin-Toolbox**](https://github.com/DanielP33/Admin-Toolbox) | PowerShell toolkit for Windows diagnostics and guarded maintenance. |
 | [**Texture Studio**](https://github.com/DanielP33/EasyNVidiaTT) | Native Rust desktop and CLI workflow for DDS texture compression (preview). |
 
@@ -24,10 +24,12 @@ I'm Daniel, an IT professional with a background in cloud computing, systems adm
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Cloud & infrastructure** | AWS · Proxmox · Docker · Kubernetes |
-| **Networking & security** | Cisco · pfSense · VLANs · VPNs |
-| **Systems** | Linux · Windows Server · Active Directory |
-| **Automation** | Bash · PowerShell · Python · Terraform · Ansible |
+| **Cloud & virtualization** | AWS (EC2, RDS, S3, Route 53, load balancing) · Proxmox · Docker · Kubernetes |
+| **Systems & storage** | Linux · Windows Server · Active Directory · Synology NAS · Backup & recovery |
+| **Networking** | Cisco · TCP/IP · Routing & switching · VLANs · DNS · DHCP · VPNs |
+| **Security** | pfSense · OPNsense · Firewall administration · Endpoint security · TLS |
+| **Automation & tooling** | Bash · PowerShell · Python · Git |
+| **Infrastructure automation** | Terraform & Ansible (foundational) |
 
 <p align="center">
   <sub>Build. Automate. Secure.</sub>

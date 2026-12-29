@@ -10,7 +10,8 @@ I'm Daniel, an IT professional working across systems administration, networking
 - **National Champion · WorldSkills Portugal 2024** — Cloud Computing
 - **Regional Champion · AzoresSkills 2024** — Cloud Computing
 - **Cisco certifications** — CCNA · CCNA Cybersecurity (formerly CyberOps Associate)
-- **Cisco training & achievement badges** — [Network Automation Essentials (DEVNAE)](https://www.credly.com/badges/448c5964-a694-45ac-9cc2-a0545de730c3) · [AI for Networking](https://www.credly.com/badges/98fe3085-7dcb-43e2-85ed-4537dcd8fabe) · [Ethical Hacker](https://www.credly.com/badges/196dd1fb-a90f-4c30-ac8e-bfc1088f44e5) · [Credly profile](https://www.credly.com/users/daniel-oliveira-pimentel/badges/credly)
+- **Cisco training & achievement badges** — [Network Automation Essentials (DEVNAE)](https://www.credly.com/badges/448c5964-a694-45ac-9cc2-a0545de730c3) · [AI for Networking](https://www.credly.com/badges/98fe3085-7dcb-43e2-85ed-4537dcd8fabe) · [Ethical Hacker](https://www.credly.com/badges/196dd1fb-a90f-4c30-ac8e-bfc1088f44e5)
+- **Credential verification** — [Cisco Transcript](https://cp.certmetrics.com/cisco/en/public/transcript/ecbf62d09fdc451fa7cfedda6352d1cf) · [Credly](https://www.credly.com/users/daniel-oliveira-pimentel/badges/credly)
 
 ## `02` / Selected projects
 

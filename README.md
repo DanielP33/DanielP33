@@ -9,7 +9,8 @@ I'm Daniel, an IT professional working across systems administration, networking
 
 - **National Champion · WorldSkills Portugal 2024** — Cloud Computing
 - **Regional Champion · AzoresSkills 2024** — Cloud Computing
-- **Cisco** — CCNA · CyberOps Associate
+- **Cisco certifications** — CCNA · CCNA Cybersecurity (formerly CyberOps Associate)
+- **Cisco training & achievement badges** — [Network Automation Essentials (DEVNAE)](https://www.credly.com/badges/448c5964-a694-45ac-9cc2-a0545de730c3) · [AI for Networking](https://www.credly.com/badges/98fe3085-7dcb-43e2-85ed-4537dcd8fabe) · [Ethical Hacker](https://www.credly.com/badges/196dd1fb-a90f-4c30-ac8e-bfc1088f44e5) · [Credly profile](https://www.credly.com/users/daniel-oliveira-pimentel/badges/credly)
 
 ## `02` / Selected projects
 
@@ -29,7 +30,7 @@ I'm Daniel, an IT professional working across systems administration, networking
 | **Networking** | Cisco · TCP/IP · Routing & switching · VLANs · DNS · DHCP · VPNs |
 | **Security** | pfSense · OPNsense · Firewall administration · Endpoint security · TLS |
 | **Automation & tooling** | Bash · PowerShell · Python · Git |
-| **Infrastructure automation** | Terraform & Ansible (foundational) |
+| **Infrastructure automation** | Terraform (foundational) · Ansible, NETCONF, RESTCONF, gNMI & YANG (Cisco training) |
 
 <p align="center">
   <sub>Build. Automate. Secure.</sub>

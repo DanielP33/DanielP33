@@ -16,7 +16,7 @@ I'm Daniel, an IT professional working across systems administration, networking
 | Project | What it does |
 | :--- | :--- |
 | [**AWS Multi-Region Infrastructure**](https://github.com/DanielP33/worldskills-cloud-2024) | National gold-winning competition case study: two AWS regions, three VPCs, auto scaling and isolated networks. |
-| [**Kubernetes Service Gateway**](https://github.com/DanielP33/Kubernetes-Project) | Local Kubernetes gateway with TLS routing and persistent PostgreSQL, alongside historical multi-service AWS manifests. |
+| [**Kubernetes Service Gateway**](https://github.com/DanielP33/Kubernetes-Project) | Multi-service Kubernetes lab: Nginx TLS gateway, Plik, Wiki.js, OneTimeSecret, EJBCA, PostgreSQL and persistent storage. |
 | [**Admin-Toolbox**](https://github.com/DanielP33/Admin-Toolbox) | PowerShell toolkit for Windows diagnostics and guarded maintenance. |
 | [**Texture Studio**](https://github.com/DanielP33/EasyNVidiaTT) | Native Rust desktop and CLI workflow for DDS texture compression (preview). |
 
